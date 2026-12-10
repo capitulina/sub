@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: Sub
+
+  datasource:
+    url: jdbc:postgresql://localhost:5433/tarefas
+    username: avaliacoes
+    password: senha-local-teste
+
+  jpa:
+    hibernate:
+      ddl-auto: update
